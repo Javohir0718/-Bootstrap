@@ -1,0 +1,23 @@
+.a{
+  background: #163a24;
+}
+.e{
+  background: #163a24;
+}
+.f{    
+  background: #163a24;   
+}
+.g{
+background: #f2efe6;
+}
+.x{
+    box-shadow: 5px 5px 20px 0 #e9e4d5;
+background: #fbfaf7;
+}
+h1{
+font-family: var(--second-family);
+font-weight: 600;
+font-size: 48px;
+line-height: 136%;
+color: #fbfaf7;
+}
